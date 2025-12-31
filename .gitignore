@@ -1,0 +1,82 @@
+# Data directories - ignore all data folders and their contents
+data/
+data/**/*
+data/**/**
+
+# Facial recognition data
+data/facial_recognition/
+data/facial_recognition/**/*
+data/facial_recognition/debug_crops/
+data/facial_recognition/*.npy
+data/facial_recognition/*.pth
+data/facial_recognition/identities.json
+checkpoints/
+*.pth
+*.pkl
+*.pt
+# Indexed video data
+data/indexed/
+data/indexed/**/*
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Model cache files (in data directories)
+data/**/*.pth
+data/**/*.pt
+data/**/*.onnx
+data/**/*.h5
+data/**/*.pb
+
+# Image files in data directories only
+data/**/*.jpg
+data/**/*.png
+data/**/*.jpeg
+data/**/*.jfif
+data/**/*.webp
+
+# Debug and log files
+*.log
+debug_crops/
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+

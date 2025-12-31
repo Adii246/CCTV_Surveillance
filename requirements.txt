@@ -1,0 +1,25 @@
+# Semantic Video Search - Dependencies
+# =====================================
+# Install with: pip install -r requirements.txt
+#
+# For GPU acceleration, install PyTorch with CUDA support first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# Adjust cu121 to match your CUDA version (cu118, cu121, cu124, etc.)
+#
+# For facial recognition GPU acceleration:
+#   pip install faiss-gpu  # Optional: Use faiss-cpu if GPU not available
+#   pip install onnxruntime-gpu  # Optional: For ONNX GPU inference
+
+torch
+torchvision
+open_clip_torch
+faiss-cpu
+Pillow
+numpy
+opencv-python
+mediapipe
+ultralytics
+
+# Note: faiss-cpu is used for identity matching
+# For GPU acceleration, install faiss-gpu instead (requires CUDA)
+# pip uninstall faiss-cpu && pip install faiss-gpu
